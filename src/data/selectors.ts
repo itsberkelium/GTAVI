@@ -87,6 +87,9 @@ const DATA_NOTES: Record<string, string> = {
   "Deaths & Losses|LOSSES": "Pocket cash lost plus BuckMe funds lost differs from lost on death by $500.",
 };
 
+/** Sections that mix seconds, counts and percent. They keep the game order. */
+const GAME_ORDER = new Set(["Jason & Lucia|PARTNER PROGRESS"]);
+
 export function totalLabelOf(scope: Scope, tab: string, section: string): string | undefined {
   return scope === "General" ? TOTAL_LABELS[`${tab}|${section}`] : undefined;
 }
@@ -100,6 +103,7 @@ export function splitSection(scope: Scope, tab: string, section: Section): { tot
   const totalLabel = totalLabelOf(scope, tab, section.name);
   const total = totalLabel ? section.stats.find((s) => s.label === totalLabel) : undefined;
   const rest = section.stats.filter((s) => s !== total);
+  if (GAME_ORDER.has(`${tab}|${section.name}`)) return { total, rows: rest };
   const numeric = rest.filter((s) => typeof s.value === "number").sort((a, b) => Number(b.value) - Number(a.value));
   const text = rest.filter((s) => typeof s.value !== "number");
   return { total, rows: [...numeric, ...text] };

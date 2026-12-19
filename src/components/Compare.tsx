@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { formatValue, progressPercent, titleCase } from "../lib/format";
 import type { Stat } from "../data/types";
 
@@ -9,6 +10,24 @@ export function matchRows(jason: Stat[], lucia: Stat[]): CompareRow[] {
   for (const s of jason) byLabel.set(s.label, { label: s.label, jason: s });
   for (const s of lucia) byLabel.set(s.label, { ...byLabel.get(s.label), label: s.label, lucia: s });
   return [...byLabel.values()];
+}
+
+/** Featured rows first (in the order given), then the other rows. `open` shows all. */
+export function pickRows(rows: CompareRow[], featured: string[], open: boolean): CompareRow[] {
+  const byLabel = new Map(rows.map((r) => [r.label, r]));
+  const first = featured.map((l) => byLabel.get(l)).filter((r): r is CompareRow => r !== undefined);
+  if (!open) return first;
+  const taken = new Set(first.map((r) => r.label));
+  return [...first, ...rows.filter((r) => !taken.has(r.label))];
+}
+
+function ShowAll({ open, hidden, onClick }: { open: boolean; hidden: number; onClick: () => void }) {
+  if (hidden <= 0) return null;
+  return (
+    <button type="button" className="more" aria-expanded={open} onClick={onClick}>
+      {open ? "Show fewer" : `Show all (${hidden} more)`}
+    </button>
+  );
 }
 
 type Lead = "jason" | "lucia" | "tie" | "none";
@@ -25,7 +44,10 @@ const cellClass = (lead: Lead, side: "jason" | "lucia") =>
 
 const show = (s?: Stat) => (s ? formatValue(s) : "No data");
 
-export function CompareTable({ title, rows }: { title: string; rows: CompareRow[] }) {
+export function CompareTable({ title, rows, featured }: { title: string; rows: CompareRow[]; featured: string[] }) {
+  const [open, setOpen] = useState(false);
+  const shown = pickRows(rows, featured, open);
+  const hidden = rows.length - pickRows(rows, featured, false).length;
   return (
     <section className="card compare">
       <h3 className="card__title">{title}</h3>
@@ -38,7 +60,7 @@ export function CompareTable({ title, rows }: { title: string; rows: CompareRow[
           </tr>
         </thead>
         <tbody>
-          {rows.map((r) => {
+          {shown.map((r) => {
             const lead = leader(r);
             return (
               <tr key={r.label}>
@@ -50,16 +72,20 @@ export function CompareTable({ title, rows }: { title: string; rows: CompareRow[
           })}
         </tbody>
       </table>
+      <ShowAll open={open} hidden={hidden} onClick={() => setOpen((o) => !o)} />
     </section>
   );
 }
 
-export function CompareList({ title, rows }: { title: string; rows: CompareRow[] }) {
+export function CompareList({ title, rows, featured }: { title: string; rows: CompareRow[]; featured: string[] }) {
+  const [open, setOpen] = useState(false);
+  const shown = pickRows(rows, featured, open);
+  const hidden = rows.length - pickRows(rows, featured, false).length;
   return (
     <section className="card compare">
       <h3 className="card__title">{title}</h3>
       <ul className="clist">
-        {rows.map((r) => {
+        {shown.map((r) => {
           const lead = leader(r);
           const a = typeof r.jason?.value === "number" ? r.jason.value : 0;
           const b = typeof r.lucia?.value === "number" ? r.lucia.value : 0;
@@ -83,6 +109,7 @@ export function CompareList({ title, rows }: { title: string; rows: CompareRow[]
           );
         })}
       </ul>
+      <ShowAll open={open} hidden={hidden} onClick={() => setOpen((o) => !o)} />
     </section>
   );
 }

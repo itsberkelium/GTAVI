@@ -9,6 +9,30 @@ import { KpiTile } from "../components/KpiTile";
 type Who = "Jason" | "Lucia";
 type Props = { snapshot: StatsSnapshot; index: StatIndex };
 
+/** Rows shown first. The others show after "Show all". */
+const CRIME_FEATURED = [
+  "CRIMES REPORTED",
+  "VEHICLES STOLEN",
+  "ROBBERIES COMMITTED",
+  "CLEAN ROBBERIES",
+  "LAW ENFORCEMENT KILLED",
+  "CIVILIANS KILLED",
+  "STEALTH TAKEDOWNS",
+  "TIME IN COMBAT",
+  "TOTAL ACCURACY",
+];
+const WANTED_FEATURED = [
+  "TIMES WANTED",
+  "TOTAL WANTED STARS",
+  "LONGEST WANTED DURATION",
+  "5-STAR WANTED LEVELS EVADED",
+  "STATS BUFFED",
+  "GYM EXERCISES COMPLETED",
+  "STATS OVERPOWERED",
+  "ZOMBIX TAKEN",
+  "MOST COMMON HEALTH STATE",
+];
+
 const FAVORITES: { label: string; key: string }[] = [
   { label: "Weapon", key: "WEAPON" },
   { label: "Vehicle", key: "OVERALL VEHICLE" },
@@ -71,13 +95,13 @@ export function JasonLucia({ snapshot, index }: Props) {
         })}
       </div>
 
-      <div className="only-desktop grid grid--two">
-        <CompareTable title="Crime" rows={crime} />
-        <CompareTable title="Wanted & wellbeing" rows={wanted} />
+      <div className="only-desktop grid grid--two grid--top">
+        <CompareTable title="Crime" rows={crime} featured={CRIME_FEATURED} />
+        <CompareTable title="Wanted & wellbeing" rows={wanted} featured={WANTED_FEATURED} />
       </div>
       <div className="only-mobile stack-lg">
-        <CompareList title="Crime" rows={crime} />
-        <CompareList title="Wanted & wellbeing" rows={wanted} />
+        <CompareList title="Crime" rows={crime} featured={CRIME_FEATURED} />
+        <CompareList title="Wanted & wellbeing" rows={wanted} featured={WANTED_FEATURED} />
       </div>
 
       <section aria-labelledby="fav-title" className="stack-lg">

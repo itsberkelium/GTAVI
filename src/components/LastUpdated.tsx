@@ -4,9 +4,9 @@ export function LastUpdated({ capturedAt }: { capturedAt: string }) {
   const absolute = formatDateTime(capturedAt);
   const relative = formatRelative(capturedAt);
   return (
-    <p className="last-updated" title="Last updated">
+    <p className="last-updated">
       <span className="live-dot" aria-hidden="true" />
-      <span className="sr-only">Last updated: </span>
+      <span className="last-updated__label">Last updated:</span>
       <time dateTime={capturedAt}>
         {absolute}
         {relative ? <span className="last-updated__rel"> · {relative}</span> : null}
