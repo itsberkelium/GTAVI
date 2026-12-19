@@ -236,8 +236,7 @@ button { font: inherit; color: inherit; }
   .page__title { font-size: 56px; }
   .card__title, .section-title { font-size: 26px; }
   .grid--two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .grid--hero { grid-template-columns: minmax(260px, 1fr) minmax(0, 1.8fr); }
-  .kpi__value { font-size: 44px; }
+  .kpi__value { font-size: 36px; }
   .counters .kpi { padding: 14px; }
   .counters { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
   .counters .kpi__value { font-size: 34px; }
@@ -254,15 +253,19 @@ button { font: inherit; color: inherit; }
   .sections { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .section--wide { grid-column: 1 / -1; }
   .section--wide .rows--two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 32px; }
-  .completion { flex-direction: column; justify-content: center; }
-  .completion .card__title { flex: none; align-self: flex-start; }
-  .ring { width: 168px; height: 168px; }
-  .ring__value { font-size: 56px; }
-  .completion__text { flex: none; align-items: center; text-align: center; }
+  .completion { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 14px 22px; }
+  .completion .card__title { flex: 1 0 100%; }
+  .ring { width: 140px; height: 140px; }
+  .ring__value { font-size: 48px; }
+  .completion__text { flex: 1 1 160px; align-items: flex-start; text-align: left; }
   .counter--desktop { display: flex; }
 }
 @media (min-width: 1000px) {
   .favgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 1200px) {
+  .grid--hero { grid-template-columns: minmax(340px, 1.25fr) minmax(0, 1.75fr); }
+  .kpi__value { font-size: 44px; }
 }
 @media (prefers-reduced-motion: no-preference) {
   .bar__fill, .split__jason, .split__lucia { transition: width 0.4s ease; }
