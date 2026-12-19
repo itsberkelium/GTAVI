@@ -287,3 +287,5 @@ button { font: inherit; color: inherit; }
 .footer__logo { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; margin: -12px 0; color: var(--link); }
 .footer__made .footer__logo { margin-left: -8px; }
 .footer__logo:hover { color: #dccbff; }
+.footer__logo svg { transition: filter 0.15s ease; }
+.footer__logo:hover svg { filter: brightness(1.15); }

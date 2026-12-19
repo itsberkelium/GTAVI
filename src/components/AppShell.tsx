@@ -47,7 +47,7 @@ export function AppShell({ children, capturedAt }: { children: ReactNode; captur
             <ClaudeMark size={16} />
             <span>by</span>
             <a className="footer__logo" href="https://berke.dev" target="_blank" rel="noopener" aria-label="Berke, berke.dev">
-              <BerkeMark size={22} />
+              <BerkeMark size={26} />
             </a>
           </p>
           <a className="footer__logo" href="https://github.com/itsberkelium/GTAVI" target="_blank" rel="noopener" aria-label="Source code on GitHub">
