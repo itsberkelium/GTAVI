@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { Link, ROUTES, usePath, type RoutePath } from "../lib/router";
 import { LastUpdated } from "./LastUpdated";
-import { OverviewIcon, PairIcon, ProgressIcon, StatsIcon, SunsetMark } from "./Icons";
+import { BerkeMark, ClaudeMark, OverviewIcon, PairIcon, ProgressIcon, StatsIcon, SunsetMark } from "./Icons";
 
 const ICONS: Record<RoutePath, ReactNode> = {
   "/": <OverviewIcon />,
@@ -40,6 +40,12 @@ export function AppShell({ children, capturedAt }: { children: ReactNode; captur
         <p>
           Stats are copied from the in-game stats screens, exactly as the game shows them. Fan project, not affiliated
           with Rockstar Games.
+        </p>
+        <p className="footer__made">
+          <span>Made with</span>
+          <ClaudeMark size={16} />
+          <span>by</span>
+          <BerkeMark size={22} />
         </p>
       </footer>
       <nav className="tabbar" aria-label="Main">
