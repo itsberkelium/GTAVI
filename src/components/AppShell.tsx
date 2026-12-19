@@ -45,7 +45,9 @@ export function AppShell({ children, capturedAt }: { children: ReactNode; captur
           <span>Made with</span>
           <ClaudeMark size={16} />
           <span>by</span>
-          <BerkeMark size={22} />
+          <a className="footer__logo" href="https://berke.dev" target="_blank" rel="noopener" aria-label="Berke, berke.dev">
+            <BerkeMark size={22} />
+          </a>
         </p>
       </footer>
       <nav className="tabbar" aria-label="Main">
