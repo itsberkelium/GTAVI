@@ -1,5 +1,5 @@
 import type { StatsSnapshot } from "../data/types";
-import { num, pick, type StatIndex } from "../data/selectors";
+import { chapterOf, num, pick, screenStats, type StatIndex } from "../data/selectors";
 import { formatClock, formatDuration, formatMoney, formatValue, titleCase } from "../lib/format";
 import { Link } from "../lib/router";
 import { CompletionRing } from "../components/CompletionRing";
@@ -18,6 +18,7 @@ export function Overview({ snapshot, index }: Props) {
   const jason = (label: string) => pick(index, "Jason", "Time & Money", "TIME & MONEY", label);
   const lucia = (label: string) => pick(index, "Lucia", "Time & Money", "TIME & MONEY", label);
 
+  const chapter = chapterOf(index);
   const completion = g(JL, "PARTNER PROGRESS", "STORY COMPLETION");
   const timePlayed = g(JL, "PARTNER PROGRESS", "TIME PLAYED");
   const earned = g("Earnings", "MONEY MADE", "TOTAL EARNED");
@@ -81,14 +82,23 @@ export function Overview({ snapshot, index }: Props) {
     <div className="page">
       <header className="page__head">
         <h1 className="page__title">Overview</h1>
-        <p className="page__sub">{snapshot.stats.length} stats from the in-game stats screens</p>
+        <p className="page__sub">{screenStats(snapshot).length} stats from the in-game stats screens</p>
       </header>
 
       <div className="grid grid--hero">
         <section className="card card--hero completion">
           <h2 className="card__title">Story completion</h2>
-          <CompletionRing value={completion && typeof completion.value === "number" ? completion.value : 0} />
-          <p className="muted">100% Completion tab is still locked in game.</p>
+          <CompletionRing value={completion && typeof completion.value === "number" ? completion.value : 0} chapter={chapter?.number} />
+          <div className="completion__text">
+            <p className="completion__pct">{completion ? formatValue(completion) : "\u2014"}</p>
+            {chapter ? (
+              <p className="completion__chapter">
+                Current chapter: Chapter {chapter.number}
+                {chapter.name ? ` \u00B7 ${titleCase(chapter.name)}` : ""}
+              </p>
+            ) : null}
+            <p className="muted">100% Completion tab is still locked in game.</p>
+          </div>
         </section>
         <div className="kpis">
           <KpiTile label="Time played" text={timeText} sub={timeSub} />

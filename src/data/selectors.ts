@@ -30,11 +30,27 @@ export function statsOf(snapshot: StatsSnapshot, scope: Scope, tab: string, sect
   );
 }
 
+/** Tabs that are not from the in-game stats screens. The Stats page does not list them. */
+export const STORY_TAB = "Story";
+
+/** Stats that come from the in-game stats screens (all stats except the chapter rows). */
+export function screenStats(snapshot: StatsSnapshot): Stat[] {
+  return snapshot.stats.filter((s) => s.tab !== STORY_TAB);
+}
+
+/** Current chapter number and optional name, or undefined when the file has no chapter rows. */
+export function chapterOf(index: StatIndex): { number: number; name?: string } | undefined {
+  const n = pick(index, "General", STORY_TAB, "CURRENT CHAPTER", "CHAPTER");
+  if (!n || typeof n.value !== "number") return undefined;
+  const name = pick(index, "General", STORY_TAB, "CURRENT CHAPTER", "CHAPTER NAME");
+  return { number: n.value, name: name && typeof name.value === "string" && name.value ? name.value : undefined };
+}
+
 /** Tabs of one scope in game order, with their stat count. */
 export function tabsOf(snapshot: StatsSnapshot, scope: Scope): { name: string; count: number }[] {
   const map = new Map<string, number>();
   for (const s of snapshot.stats) {
-    if (s.scope === scope) map.set(s.tab, (map.get(s.tab) ?? 0) + 1);
+    if (s.scope === scope && s.tab !== STORY_TAB) map.set(s.tab, (map.get(s.tab) ?? 0) + 1);
   }
   return [...map].map(([name, count]) => ({ name, count }));
 }
