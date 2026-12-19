@@ -93,8 +93,9 @@ export function Overview({ snapshot, index }: Props) {
             <p className="completion__pct">{completion ? formatValue(completion) : "\u2014"}</p>
             {chapter ? (
               <p className="completion__chapter">
-                Current chapter: Chapter {chapter.number}
-                {chapter.name ? ` \u00B7 ${titleCase(chapter.name)}` : ""}
+                Current chapter:{" "}
+                <span className="nowrap">Chapter {chapter.number}</span>
+                {chapter.name ? <span className="nowrap">{` \u00B7 ${titleCase(chapter.name)}`}</span> : null}
               </p>
             ) : null}
             <p className="muted">100% Completion tab is still locked in game.</p>

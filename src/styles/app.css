@@ -110,6 +110,7 @@ button { font: inherit; color: inherit; }
 .ring__value { font-family: var(--font-head); font-weight: 700; font-size: 40px; line-height: 1; letter-spacing: 0.03em; font-variant-numeric: tabular-nums; }
 .completion__text { flex: 1 1 120px; display: flex; flex-direction: column; gap: 6px; }
 .completion__pct { margin: 0; font-family: var(--font-head); font-weight: 700; font-size: 44px; line-height: 1; letter-spacing: 0.03em; font-variant-numeric: tabular-nums; }
+.nowrap { white-space: nowrap; }
 .completion__chapter { margin: 0; color: var(--text); font-weight: 600; }
 .completion__text .muted { margin: 0; }
 .counter--desktop { display: none; }
