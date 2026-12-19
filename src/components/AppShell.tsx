@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { Link, ROUTES, usePath, type RoutePath } from "../lib/router";
 import { LastUpdated } from "./LastUpdated";
-import { BerkeMark, ClaudeMark, OverviewIcon, PairIcon, ProgressIcon, StatsIcon, SunsetMark } from "./Icons";
+import { BerkeMark, ClaudeMark, GitHubMark, OverviewIcon, PairIcon, ProgressIcon, StatsIcon, SunsetMark } from "./Icons";
 
 const ICONS: Record<RoutePath, ReactNode> = {
   "/": <OverviewIcon />,
@@ -41,14 +41,19 @@ export function AppShell({ children, capturedAt }: { children: ReactNode; captur
           Stats are copied from the in-game stats screens, exactly as the game shows them. Fan project, not affiliated
           with Rockstar Games.
         </p>
-        <p className="footer__made">
-          <span>Made with</span>
-          <ClaudeMark size={16} />
-          <span>by</span>
-          <a className="footer__logo" href="https://berke.dev" target="_blank" rel="noopener" aria-label="Berke, berke.dev">
-            <BerkeMark size={22} />
+        <div className="footer__row">
+          <p className="footer__made">
+            <span>Made with</span>
+            <ClaudeMark size={16} />
+            <span>by</span>
+            <a className="footer__logo" href="https://berke.dev" target="_blank" rel="noopener" aria-label="Berke, berke.dev">
+              <BerkeMark size={22} />
+            </a>
+          </p>
+          <a className="footer__logo" href="https://github.com/itsberkelium/GTAVI" target="_blank" rel="noopener" aria-label="Source code on GitHub">
+            <GitHubMark size={22} />
           </a>
-        </p>
+        </div>
       </footer>
       <nav className="tabbar" aria-label="Main">
         {ROUTES.map((r) => (
