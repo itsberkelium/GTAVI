@@ -2,6 +2,8 @@
 
 A small static website that shows my GTA VI (PS5) in-game stats. It has four views: Overview, Jason & Lucia, Stats and Progress. The layout is mobile first.
 
+Live site: https://gta.berke.dev
+
 Fan project. Not affiliated with Rockstar Games.
 
 ## Stack
