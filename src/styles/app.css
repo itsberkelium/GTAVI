@@ -17,7 +17,7 @@
   --jason: #ffa45c;
   --lucia: #ff4f9a;
   --earned: #4fd1a5;
-  --spent: #f4eeff;
+  --spent: #ff6b6b;
   --pad: 18px;
   --gap: 16px;
   --radius: 14px;
@@ -277,3 +277,7 @@ button { font: inherit; color: inherit; }
 
 .last-updated__label { color: var(--muted); }
 .grid--top { align-items: start; }
+
+.split__names { display: flex; justify-content: space-between; margin: 0; font-family: var(--font-head); font-weight: 700; font-size: 16px; letter-spacing: 0.08em; text-transform: uppercase; }
+.facts > div { display: flex; flex-direction: column; justify-content: space-between; gap: 4px; }
+.facts dd { margin: 0; }

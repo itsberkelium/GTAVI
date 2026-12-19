@@ -103,15 +103,19 @@ export function Overview({ snapshot, index }: Props) {
         </section>
         <div className="kpis">
           <KpiTile label="Time played" text={timeText} sub={timeSub} />
+          <KpiTile label="Deaths / arrests" text={deathsText} />
           <KpiTile stat={earned} label="Money earned" tone="earned" />
           <KpiTile stat={spent} label="Money spent" tone="spent" />
-          <KpiTile label="Deaths / arrests" text={deathsText} />
         </div>
       </div>
 
       <div className="grid grid--two">
         <section className="card">
           <h2 className="card__title">Jason vs Lucia</h2>
+          <p className="split__names" aria-hidden="true">
+            <span className="c-jason">Jason</span>
+            <span className="c-lucia">Lucia</span>
+          </p>
           <div className="stack">
             <SplitBar label="Time played" jason={num(jason("TIME PLAYED"))} lucia={num(lucia("TIME PLAYED"))} format={formatDuration} />
             <SplitBar label="Money earned" jason={num(jason("MONEY EARNED"))} lucia={num(lucia("MONEY EARNED"))} format={formatMoney} />
@@ -119,7 +123,7 @@ export function Overview({ snapshot, index }: Props) {
           </div>
           <dl className="facts">
             <div><dt className="label">Together</dt><dd>{together ? formatValue(together) : "\u2014"}</dd></div>
-            <div><dt className="label">Robberies together</dt><dd>{robberies ? formatValue(robberies) : "\u2014"}</dd></div>
+            <div><dt className="label">Robberies</dt><dd>{robberies ? formatValue(robberies) : "\u2014"}</dd></div>
             <div><dt className="label">Holding hands</dt><dd>{hands ? formatValue(hands) : "\u2014"}</dd></div>
           </dl>
           <Link to="/jason-and-lucia" className="link">Compare all character stats →</Link>
