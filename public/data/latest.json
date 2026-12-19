@@ -2337,6 +2337,20 @@
       "section": "FAVORITES",
       "label": "ALCOHOLIC DRINK",
       "value": "FROZEN BANANA DAIQUIRI"
+    },
+    {
+      "tab": "Story",
+      "section": "CURRENT CHAPTER",
+      "label": "CHAPTER",
+      "value": 3,
+      "scope": "General"
+    },
+    {
+      "tab": "Story",
+      "section": "CURRENT CHAPTER",
+      "label": "CHAPTER NAME",
+      "value": "HIDDEN CHARGES",
+      "scope": "General"
     }
   ]
 }
