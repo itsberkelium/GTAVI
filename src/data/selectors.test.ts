@@ -4,7 +4,7 @@ import type { StatsSnapshot } from "./types";
 import { sectionsOf, splitSection } from "./selectors";
 import { matchRows, pickRows } from "../components/Compare";
 
-const snap = JSON.parse(readFileSync("public/data/latest.json", "utf8")) as StatsSnapshot;
+const snap = JSON.parse(readFileSync("public/data/history/2026-12-19T23-01-02.json", "utf8")) as StatsSnapshot;
 
 describe("splitSection", () => {
   it("keeps game order in Partner Progress", () => {

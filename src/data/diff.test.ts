@@ -3,7 +3,7 @@ import { describe, expect, it } from "vitest";
 import { diffSnapshots } from "./loadData";
 import type { StatsSnapshot } from "./types";
 
-const base = JSON.parse(readFileSync("public/data/latest.json", "utf8")) as StatsSnapshot;
+const base = JSON.parse(readFileSync("public/data/history/2026-12-19T23-01-02.json", "utf8")) as StatsSnapshot;
 const clone = (): StatsSnapshot => JSON.parse(JSON.stringify(base)) as StatsSnapshot;
 
 describe("diffSnapshots", () => {

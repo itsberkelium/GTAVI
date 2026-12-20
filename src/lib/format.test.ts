@@ -3,7 +3,7 @@ import { describe, expect, it } from "vitest";
 import type { StatsSnapshot } from "../data/types";
 import { formatClock, formatDelta, formatDuration, formatMoney, formatValue, progressPercent, titleCase } from "./format";
 
-const snapshot = JSON.parse(readFileSync("public/data/latest.json", "utf8")) as StatsSnapshot;
+const snapshot = JSON.parse(readFileSync("public/data/history/2026-12-19T23-01-02.json", "utf8")) as StatsSnapshot;
 const find = (scope: string, label: string, tab?: string) =>
   snapshot.stats.find((s) => s.scope === scope && s.label === label && (tab === undefined || s.tab === tab));
 
