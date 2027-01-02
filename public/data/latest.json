@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "capturedAt": "2026-12-28T00:20:00+03:00",
+  "capturedAt": "2027-01-02T04:50:31+03:00",
   "stats": [
     {
       "tab": "Jason & Lucia",
       "section": "PARTNER PROGRESS",
       "label": "STORY COMPLETION",
-      "value": 73.3,
+      "value": 85.1,
       "unit": "%",
       "scope": "General"
     },
@@ -14,7 +14,7 @@
       "tab": "Jason & Lucia",
       "section": "PARTNER PROGRESS",
       "label": "TIME PLAYED",
-      "value": 298360,
+      "value": 367332,
       "unit": "s",
       "scope": "General"
     },
@@ -22,7 +22,7 @@
       "tab": "Jason & Lucia",
       "section": "PARTNER PROGRESS",
       "label": "TIME PLAYED AS JASON",
-      "value": 216444,
+      "value": 265516,
       "unit": "s",
       "scope": "General"
     },
@@ -30,7 +30,7 @@
       "tab": "Jason & Lucia",
       "section": "PARTNER PROGRESS",
       "label": "TIME PLAYED AS LUCIA",
-      "value": 81718,
+      "value": 101618,
       "unit": "s",
       "scope": "General"
     },
@@ -38,7 +38,7 @@
       "tab": "Jason & Lucia",
       "section": "PARTNER PROGRESS",
       "label": "TIME PLAYED TOGETHER",
-      "value": 97656,
+      "value": 111065,
       "unit": "s",
       "scope": "General"
     },
@@ -46,7 +46,7 @@
       "tab": "Jason & Lucia",
       "section": "PARTNER PROGRESS",
       "label": "TIME HOLDING HANDS",
-      "value": 1132,
+      "value": 1195,
       "unit": "s",
       "scope": "General"
     },
@@ -54,7 +54,7 @@
       "tab": "Jason & Lucia",
       "section": "PARTNER PROGRESS",
       "label": "ROBBERIES TOGETHER",
-      "value": 30,
+      "value": 35,
       "scope": "General"
     },
     {
@@ -68,14 +68,14 @@
       "tab": "Jason & Lucia",
       "section": "PARTNER PROGRESS",
       "label": "GARAGES OWNED",
-      "value": 8,
+      "value": 9,
       "scope": "General"
     },
     {
       "tab": "Jason & Lucia",
       "section": "PARTNER PROGRESS",
       "label": "STANDOUT VEHICLES FOUND",
-      "value": 32,
+      "value": 36,
       "max": 267,
       "scope": "General"
     },
@@ -83,7 +83,7 @@
       "tab": "Jason & Lucia",
       "section": "PARTNER PROGRESS",
       "label": "UNIQUE WEAPON VARIANTS FOUND",
-      "value": 17,
+      "value": 19,
       "max": 127,
       "scope": "General"
     },
@@ -99,7 +99,7 @@
       "tab": "Jason & Lucia",
       "section": "PARTNER PROGRESS",
       "label": "SHOPS DISCOVERED",
-      "value": 707,
+      "value": 721,
       "scope": "General"
     },
     {
@@ -113,42 +113,42 @@
       "tab": "Jason & Lucia",
       "section": "WELLBEING",
       "label": "HEALTH BUFFS",
-      "value": 203,
+      "value": 267,
       "scope": "General"
     },
     {
       "tab": "Jason & Lucia",
       "section": "WELLBEING",
       "label": "HEALTH OVERPOWERS",
-      "value": 26,
+      "value": 30,
       "scope": "General"
     },
     {
       "tab": "Jason & Lucia",
       "section": "WELLBEING",
       "label": "STAMINA BUFFS",
-      "value": 314,
+      "value": 403,
       "scope": "General"
     },
     {
       "tab": "Jason & Lucia",
       "section": "WELLBEING",
       "label": "STAMINA OVERPOWERS",
-      "value": 27,
+      "value": 31,
       "scope": "General"
     },
     {
       "tab": "Jason & Lucia",
       "section": "WELLBEING",
       "label": "FOCUS BUFFS",
-      "value": 357,
+      "value": 443,
       "scope": "General"
     },
     {
       "tab": "Jason & Lucia",
       "section": "WELLBEING",
       "label": "FOCUS OVERPOWERS",
-      "value": 27,
+      "value": 31,
       "scope": "General"
     },
     {
@@ -162,35 +162,35 @@
       "tab": "Jason & Lucia",
       "section": "WELLBEING",
       "label": "GYM EXERCISES COMPLETED",
-      "value": 93,
+      "value": 128,
       "scope": "General"
     },
     {
       "tab": "Jason & Lucia",
       "section": "VEHICLES",
       "label": "TOTAL VEHICLES REGISTERED",
-      "value": 23,
+      "value": 29,
       "scope": "General"
     },
     {
       "tab": "Jason & Lucia",
       "section": "VEHICLES",
       "label": "VEHICLES RESPRAYED AT PAY 'N' SPRAYS",
-      "value": 30,
+      "value": 47,
       "scope": "General"
     },
     {
       "tab": "Jason & Lucia",
       "section": "VEHICLES",
       "label": "DESTROYED VEHICLES REPAIRED",
-      "value": 0,
+      "value": 3,
       "scope": "General"
     },
     {
       "tab": "Jason & Lucia",
       "section": "VEHICLES",
       "label": "VEHICLES REFUELED",
-      "value": 18,
+      "value": 27,
       "scope": "General"
     },
     {
@@ -211,28 +211,28 @@
       "tab": "Jason & Lucia",
       "section": "VEHICLES",
       "label": "RYDEME TRIPS",
-      "value": 10,
+      "value": 13,
       "scope": "General"
     },
     {
       "tab": "Jason & Lucia",
       "section": "VEHICLES",
       "label": "PUBLIC TRANSPORT TAKEN",
-      "value": 1,
+      "value": 3,
       "scope": "General"
     },
     {
       "tab": "Jason & Lucia",
       "section": "VEHICLES",
       "label": "VEHICLES RENTED",
-      "value": 28,
+      "value": 48,
       "scope": "General"
     },
     {
       "tab": "Jason & Lucia",
       "section": "DISTANCE TRAVELED",
       "label": "BY WALKING",
-      "value": 57.58,
+      "value": 68.57,
       "unit": "km",
       "scope": "General"
     },
@@ -240,7 +240,7 @@
       "tab": "Jason & Lucia",
       "section": "DISTANCE TRAVELED",
       "label": "BY RUNNING",
-      "value": 62.44,
+      "value": 77.53,
       "unit": "km",
       "scope": "General"
     },
@@ -248,7 +248,7 @@
       "tab": "Jason & Lucia",
       "section": "DISTANCE TRAVELED",
       "label": "BY SWIMMING",
-      "value": 3.87,
+      "value": 5.14,
       "unit": "km",
       "scope": "General"
     },
@@ -256,7 +256,7 @@
       "tab": "Jason & Lucia",
       "section": "DISTANCE TRAVELED",
       "label": "UNDERWATER",
-      "value": 2.97,
+      "value": 3.78,
       "unit": "km",
       "scope": "General"
     },
@@ -264,7 +264,7 @@
       "tab": "Jason & Lucia",
       "section": "DISTANCE TRAVELED",
       "label": "BY PARACHUTE",
-      "value": 2.41,
+      "value": 2.65,
       "unit": "km",
       "scope": "General"
     },
@@ -272,7 +272,7 @@
       "tab": "Jason & Lucia",
       "section": "DISTANCE TRAVELED",
       "label": "BY LAND VEHICLE",
-      "value": 1637.08,
+      "value": 2182.03,
       "unit": "km",
       "scope": "General"
     },
@@ -280,7 +280,7 @@
       "tab": "Jason & Lucia",
       "section": "DISTANCE TRAVELED",
       "label": "BY WATERCRAFT",
-      "value": 70.52,
+      "value": 79.94,
       "unit": "km",
       "scope": "General"
     },
@@ -288,7 +288,7 @@
       "tab": "Jason & Lucia",
       "section": "DISTANCE TRAVELED",
       "label": "BY AIRCRAFT",
-      "value": 257.49,
+      "value": 330.54,
       "unit": "km",
       "scope": "General"
     },
@@ -296,42 +296,42 @@
       "tab": "Jason & Lucia",
       "section": "DRUGS, FOOD & AMMO",
       "label": "ZOMBIX TAKEN",
-      "value": 100,
+      "value": 113,
       "scope": "General"
     },
     {
       "tab": "Jason & Lucia",
       "section": "DRUGS, FOOD & AMMO",
       "label": "ADRENALINE TAKEN",
-      "value": 28,
+      "value": 32,
       "scope": "General"
     },
     {
       "tab": "Jason & Lucia",
       "section": "DRUGS, FOOD & AMMO",
       "label": "ARMOR EQUIPPED",
-      "value": 90,
+      "value": 110,
       "scope": "General"
     },
     {
       "tab": "Jason & Lucia",
       "section": "DRUGS, FOOD & AMMO",
       "label": "FOOD EATEN",
-      "value": 74,
-      "scope": "General"
-    },
-    {
-      "tab": "Jason & Lucia",
-      "section": "DRUGS, FOOD & AMMO",
-      "label": "DRINKS CONSUMED",
       "value": 93,
       "scope": "General"
     },
     {
       "tab": "Jason & Lucia",
       "section": "DRUGS, FOOD & AMMO",
+      "label": "DRINKS CONSUMED",
+      "value": 102,
+      "scope": "General"
+    },
+    {
+      "tab": "Jason & Lucia",
+      "section": "DRUGS, FOOD & AMMO",
       "label": "ALCOHOLIC DRINKS CONSUMED",
-      "value": 34,
+      "value": 58,
       "scope": "General"
     },
     {
@@ -366,21 +366,21 @@
       "tab": "Jason & Lucia",
       "section": "DRUGS, FOOD & AMMO",
       "label": "SHOTS FIRED",
-      "value": 11492,
+      "value": 14262,
       "scope": "General"
     },
     {
       "tab": "Jason & Lucia",
       "section": "DRUGS, FOOD & AMMO",
       "label": "EXPLOSIVES THROWN",
-      "value": 29,
+      "value": 35,
       "scope": "General"
     },
     {
       "tab": "Earnings",
       "section": "MONEY MADE",
       "label": "TOTAL EARNED",
-      "value": 1743647,
+      "value": 2268970,
       "unit": "USD",
       "scope": "General"
     },
@@ -388,7 +388,7 @@
       "tab": "Earnings",
       "section": "MONEY MADE",
       "label": "TASK REWARDS",
-      "value": 312345,
+      "value": 468395,
       "unit": "USD",
       "scope": "General"
     },
@@ -396,7 +396,7 @@
       "tab": "Earnings",
       "section": "MONEY MADE",
       "label": "NARCOTICS FENCED",
-      "value": 115060,
+      "value": 121140,
       "unit": "USD",
       "scope": "General"
     },
@@ -404,7 +404,7 @@
       "tab": "Earnings",
       "section": "MONEY MADE",
       "label": "JEWELRY FENCED",
-      "value": 80140,
+      "value": 118130,
       "unit": "USD",
       "scope": "General"
     },
@@ -412,7 +412,7 @@
       "tab": "Earnings",
       "section": "MONEY MADE",
       "label": "MARKED BILLS FENCED",
-      "value": 234280,
+      "value": 372140,
       "unit": "USD",
       "scope": "General"
     },
@@ -420,7 +420,7 @@
       "tab": "Earnings",
       "section": "MONEY MADE",
       "label": "TOTAL ROBBERY TAKE",
-      "value": 45153,
+      "value": 56810,
       "unit": "USD",
       "scope": "General"
     },
@@ -428,7 +428,7 @@
       "tab": "Earnings",
       "section": "MONEY MADE",
       "label": "VEHICLES FENCED",
-      "value": 439015,
+      "value": 543075,
       "unit": "USD",
       "scope": "General"
     },
@@ -452,7 +452,7 @@
       "tab": "Earnings",
       "section": "MONEY MADE",
       "label": "FOUND IN WORLD",
-      "value": 168776,
+      "value": 172027,
       "unit": "USD",
       "scope": "General"
     },
@@ -460,7 +460,7 @@
       "tab": "Earnings",
       "section": "MONEY MADE",
       "label": "MADE FROM MUGGINGS",
-      "value": 235,
+      "value": 1302,
       "unit": "USD",
       "scope": "General"
     },
@@ -468,7 +468,7 @@
       "tab": "Earnings",
       "section": "MONEY MADE",
       "label": "MADE FROM LOOTING",
-      "value": 5170,
+      "value": 5192,
       "unit": "USD",
       "scope": "General"
     },
@@ -484,28 +484,28 @@
       "tab": "Earnings",
       "section": "MONEY MADE",
       "label": "CASH REGISTERS ROBBED",
-      "value": 56,
+      "value": 75,
       "scope": "General"
     },
     {
       "tab": "Earnings",
       "section": "MONEY MADE",
       "label": "LOCKBOXES ROBBED",
-      "value": 15,
+      "value": 22,
       "scope": "General"
     },
     {
       "tab": "Earnings",
       "section": "MONEY MADE",
       "label": "SAFES ROBBED",
-      "value": 36,
+      "value": 47,
       "scope": "General"
     },
     {
       "tab": "Spending",
       "section": "FINANCES",
       "label": "TOTAL SPENT",
-      "value": 742618,
+      "value": 1167235,
       "unit": "USD",
       "scope": "General"
     },
@@ -521,7 +521,7 @@
       "tab": "Spending",
       "section": "WEAPONS",
       "label": "TOTAL SPENT ON WEAPONS & EQUIPMENT",
-      "value": 67671,
+      "value": 96160,
       "unit": "USD",
       "scope": "General"
     },
@@ -529,7 +529,7 @@
       "tab": "Spending",
       "section": "WEAPONS",
       "label": "WEAPONS",
-      "value": 33790,
+      "value": 48940,
       "unit": "USD",
       "scope": "General"
     },
@@ -537,7 +537,7 @@
       "tab": "Spending",
       "section": "WEAPONS",
       "label": "WEAPON MODS",
-      "value": 23981,
+      "value": 33456,
       "unit": "USD",
       "scope": "General"
     },
@@ -545,7 +545,7 @@
       "tab": "Spending",
       "section": "WEAPONS",
       "label": "SPENT ON AMMO",
-      "value": 3040,
+      "value": 4969,
       "unit": "USD",
       "scope": "General"
     },
@@ -561,7 +561,7 @@
       "tab": "Spending",
       "section": "WEAPONS",
       "label": "SPENT ON EXPLOSIVES",
-      "value": 695,
+      "value": 1880,
       "unit": "USD",
       "scope": "General"
     },
@@ -569,7 +569,7 @@
       "tab": "Spending",
       "section": "WEAPONS",
       "label": "SPENT ON BODY ARMOR",
-      "value": 3000,
+      "value": 3750,
       "unit": "USD",
       "scope": "General"
     },
@@ -585,7 +585,7 @@
       "tab": "Spending",
       "section": "VEHICLES",
       "label": "TOTAL SPENT ON VEHICLES",
-      "value": 566942,
+      "value": 939509,
       "unit": "USD",
       "scope": "General"
     },
@@ -593,7 +593,7 @@
       "tab": "Spending",
       "section": "VEHICLES",
       "label": "SPENT ON VEHICLE MODS",
-      "value": 358045,
+      "value": 540440,
       "unit": "USD",
       "scope": "General"
     },
@@ -601,7 +601,7 @@
       "tab": "Spending",
       "section": "VEHICLES",
       "label": "VEHICLE REPAIR AND MAINTENANCE COSTS",
-      "value": 25851,
+      "value": 34128,
       "unit": "USD",
       "scope": "General"
     },
@@ -609,7 +609,7 @@
       "tab": "Spending",
       "section": "VEHICLES",
       "label": "VEHICLE RECOVERY COSTS",
-      "value": 14772,
+      "value": 17722,
       "unit": "USD",
       "scope": "General"
     },
@@ -617,7 +617,7 @@
       "tab": "Spending",
       "section": "VEHICLES",
       "label": "VEHICLE REGISTRATION COSTS",
-      "value": 167800,
+      "value": 346500,
       "unit": "USD",
       "scope": "General"
     },
@@ -625,7 +625,7 @@
       "tab": "Spending",
       "section": "VEHICLES",
       "label": "GAS & RECHARGES",
-      "value": 474,
+      "value": 719,
       "unit": "USD",
       "scope": "General"
     },
@@ -641,7 +641,7 @@
       "tab": "Spending",
       "section": "COSMETICS",
       "label": "TOTAL SPENT ON COSMETICS",
-      "value": 48457,
+      "value": 48965,
       "unit": "USD",
       "scope": "General"
     },
@@ -649,7 +649,7 @@
       "tab": "Spending",
       "section": "COSMETICS",
       "label": "SPENT ON CLOTHING",
-      "value": 36362,
+      "value": 36870,
       "unit": "USD",
       "scope": "General"
     },
@@ -705,7 +705,7 @@
       "tab": "Spending",
       "section": "SERVICES",
       "label": "TOTAL SPENT ON SERVICES",
-      "value": 23240,
+      "value": 42879,
       "unit": "USD",
       "scope": "General"
     },
@@ -713,7 +713,7 @@
       "tab": "Spending",
       "section": "SERVICES",
       "label": "SPENT ON ACTIVITIES",
-      "value": 17060,
+      "value": 34050,
       "unit": "USD",
       "scope": "General"
     },
@@ -721,7 +721,7 @@
       "tab": "Spending",
       "section": "SERVICES",
       "label": "TIPS PAID",
-      "value": 150,
+      "value": 240,
       "unit": "USD",
       "scope": "General"
     },
@@ -729,7 +729,7 @@
       "tab": "Spending",
       "section": "SERVICES",
       "label": "BAR & WAITSTAFF TIPS",
-      "value": 130,
+      "value": 190,
       "unit": "USD",
       "scope": "General"
     },
@@ -737,7 +737,7 @@
       "tab": "Spending",
       "section": "SERVICES",
       "label": "HOTEL STAFF TIPS",
-      "value": 20,
+      "value": 30,
       "unit": "USD",
       "scope": "General"
     },
@@ -753,7 +753,7 @@
       "tab": "Spending",
       "section": "SERVICES",
       "label": "RYDEME TRIPS PAID FOR",
-      "value": 1998,
+      "value": 2962,
       "unit": "USD",
       "scope": "General"
     },
@@ -761,7 +761,7 @@
       "tab": "Spending",
       "section": "SERVICES",
       "label": "PUBLIC TRANSPORT PAID FOR",
-      "value": 6,
+      "value": 106,
       "unit": "USD",
       "scope": "General"
     },
@@ -769,7 +769,7 @@
       "tab": "Spending",
       "section": "SERVICES",
       "label": "ROAD TOLLS PAID",
-      "value": 90,
+      "value": 105,
       "unit": "USD",
       "scope": "General"
     },
@@ -785,7 +785,7 @@
       "tab": "Spending",
       "section": "RETAIL",
       "label": "TOTAL SPENT ON RETAIL",
-      "value": 36308,
+      "value": 39722,
       "unit": "USD",
       "scope": "General"
     },
@@ -793,7 +793,7 @@
       "tab": "Spending",
       "section": "RETAIL",
       "label": "SPENT ON ZOMBIX",
-      "value": 180,
+      "value": 225,
       "unit": "USD",
       "scope": "General"
     },
@@ -801,7 +801,7 @@
       "tab": "Spending",
       "section": "RETAIL",
       "label": "SPENT ON FOOD",
-      "value": 241,
+      "value": 270,
       "unit": "USD",
       "scope": "General"
     },
@@ -809,7 +809,7 @@
       "tab": "Spending",
       "section": "RETAIL",
       "label": "SPENT ON SNACKS",
-      "value": 49,
+      "value": 98,
       "unit": "USD",
       "scope": "General"
     },
@@ -817,7 +817,7 @@
       "tab": "Spending",
       "section": "RETAIL",
       "label": "SPENT ON FAST FOOD",
-      "value": 182,
+      "value": 304,
       "unit": "USD",
       "scope": "General"
     },
@@ -825,7 +825,7 @@
       "tab": "Spending",
       "section": "RETAIL",
       "label": "SPENT ON DRINKS",
-      "value": 117,
+      "value": 163,
       "unit": "USD",
       "scope": "General"
     },
@@ -833,7 +833,7 @@
       "tab": "Spending",
       "section": "RETAIL",
       "label": "SPENT ON ALCOHOL",
-      "value": 515,
+      "value": 618,
       "unit": "USD",
       "scope": "General"
     },
@@ -849,7 +849,7 @@
       "tab": "Spending",
       "section": "RETAIL",
       "label": "MISC SPENDING",
-      "value": 35024,
+      "value": 38044,
       "unit": "USD",
       "scope": "General"
     },
@@ -857,63 +857,63 @@
       "tab": "Wanted & Heat",
       "section": "WANTED",
       "label": "CRIMES REPORTED",
-      "value": 882,
+      "value": 1131,
       "scope": "General"
     },
     {
       "tab": "Wanted & Heat",
       "section": "WANTED",
       "label": "TIMES WANTED",
-      "value": 208,
+      "value": 253,
       "scope": "General"
     },
     {
       "tab": "Wanted & Heat",
       "section": "WANTED",
       "label": "TOTAL WANTED STARS GAINED",
-      "value": 488,
+      "value": 590,
       "scope": "General"
     },
     {
       "tab": "Wanted & Heat",
       "section": "WANTED",
       "label": "1-STAR WANTED LEVELS EVADED",
-      "value": 47,
+      "value": 59,
       "scope": "General"
     },
     {
       "tab": "Wanted & Heat",
       "section": "WANTED",
       "label": "2-STAR WANTED LEVELS EVADED",
-      "value": 75,
+      "value": 95,
       "scope": "General"
     },
     {
       "tab": "Wanted & Heat",
       "section": "WANTED",
       "label": "3-STAR WANTED LEVELS EVADED",
-      "value": 58,
+      "value": 67,
       "scope": "General"
     },
     {
       "tab": "Wanted & Heat",
       "section": "WANTED",
       "label": "4-STAR WANTED LEVELS EVADED",
-      "value": 15,
+      "value": 18,
       "scope": "General"
     },
     {
       "tab": "Wanted & Heat",
       "section": "WANTED",
       "label": "5-STAR WANTED LEVELS EVADED",
-      "value": 5,
+      "value": 8,
       "scope": "General"
     },
     {
       "tab": "Wanted & Heat",
       "section": "WANTED",
       "label": "LONGEST WANTED DURATION",
-      "value": 1790,
+      "value": 2944,
       "unit": "s",
       "scope": "General"
     },
@@ -937,56 +937,56 @@
       "tab": "Wanted & Heat",
       "section": "WANTED",
       "label": "WANTED STARS LOST",
-      "value": 447,
+      "value": 547,
       "scope": "General"
     },
     {
       "tab": "Wanted & Heat",
       "section": "WANTED",
       "label": "ESCAPED FROM COPS",
-      "value": 94,
+      "value": 119,
       "scope": "General"
     },
     {
       "tab": "Wanted & Heat",
       "section": "WANTED",
       "label": "K9 UNITS EVADED",
-      "value": 3,
+      "value": 4,
       "scope": "General"
     },
     {
       "tab": "Wanted & Heat",
       "section": "WANTED",
       "label": "WANTED EVADED IN LAND VEHICLE",
-      "value": 128,
+      "value": 158,
       "scope": "General"
     },
     {
       "tab": "Wanted & Heat",
       "section": "WANTED",
       "label": "WANTED EVADED IN WATERCRAFT",
-      "value": 6,
+      "value": 7,
       "scope": "General"
     },
     {
       "tab": "Wanted & Heat",
       "section": "WANTED",
       "label": "WANTED EVADED IN AIRCRAFT",
-      "value": 5,
+      "value": 6,
       "scope": "General"
     },
     {
       "tab": "Wanted & Heat",
       "section": "WANTED",
       "label": "WANTED EVADED ON FOOT",
-      "value": 56,
+      "value": 68,
       "scope": "General"
     },
     {
       "tab": "Wanted & Heat",
       "section": "WANTED",
       "label": "PARTNER USED AS DECOY",
-      "value": 3,
+      "value": 4,
       "scope": "General"
     },
     {
@@ -1014,7 +1014,7 @@
       "tab": "Wanted & Heat",
       "section": "FAILURES",
       "label": "2-STAR WANTED LEVEL FAILURES",
-      "value": 4,
+      "value": 5,
       "scope": "General"
     },
     {
@@ -1049,14 +1049,14 @@
       "tab": "Wanted & Heat",
       "section": "HEAT",
       "label": "HEAT AREAS CLEARED",
-      "value": 39,
+      "value": 51,
       "scope": "General"
     },
     {
       "tab": "Wanted & Heat",
       "section": "HEAT",
       "label": "TIME SPENT IN HEAT AREAS",
-      "value": 10184,
+      "value": 14949,
       "unit": "s",
       "scope": "General"
     },
@@ -1064,70 +1064,70 @@
       "tab": "Wanted & Heat",
       "section": "HEAT",
       "label": "UNKNOWN SUSPECT STATUS REGAINED",
-      "value": 236,
+      "value": 261,
       "scope": "General"
     },
     {
       "tab": "Wanted & Heat",
       "section": "HEAT",
       "label": "APPEARANCE RECOGNITION CLEARED",
-      "value": 158,
+      "value": 198,
       "scope": "General"
     },
     {
       "tab": "Wanted & Heat",
       "section": "HEAT",
       "label": "CLOTHING RECOGNITION CLEARED",
-      "value": 54,
+      "value": 67,
       "scope": "General"
     },
     {
       "tab": "Wanted & Heat",
       "section": "HEAT",
       "label": "VEHICLE RECOGNITION CLEARED",
-      "value": 6,
+      "value": 7,
       "scope": "General"
     },
     {
       "tab": "Wanted & Heat",
       "section": "HEAT",
       "label": "PARTNER RECOGNITION CLEARED",
-      "value": 104,
+      "value": 112,
       "scope": "General"
     },
     {
       "tab": "Wanted & Heat",
       "section": "HEAT",
       "label": "CLEAN ROBBERIES COMMITTED",
-      "value": 4,
+      "value": 6,
       "scope": "General"
     },
     {
       "tab": "Wanted & Heat",
       "section": "HEAT",
       "label": "CCTV FOOTAGE DESTROYED",
-      "value": 31,
+      "value": 38,
       "scope": "General"
     },
     {
       "tab": "Wanted & Heat",
       "section": "HEAT",
       "label": "MASKS EQUIPPED",
-      "value": 230,
+      "value": 271,
       "scope": "General"
     },
     {
       "tab": "Vehicle Theft & Combat",
       "section": "VEHICLE THEFT",
       "label": "CARS STOLEN",
-      "value": 225,
+      "value": 274,
       "scope": "General"
     },
     {
       "tab": "Vehicle Theft & Combat",
       "section": "VEHICLE THEFT",
       "label": "MOTORCYCLES STOLEN",
-      "value": 35,
+      "value": 39,
       "scope": "General"
     },
     {
@@ -1141,28 +1141,28 @@
       "tab": "Vehicle Theft & Combat",
       "section": "VEHICLE THEFT",
       "label": "ATVS STOLEN",
-      "value": 4,
-      "scope": "General"
-    },
-    {
-      "tab": "Vehicle Theft & Combat",
-      "section": "VEHICLE THEFT",
-      "label": "WATERCRAFT STOLEN",
-      "value": 23,
-      "scope": "General"
-    },
-    {
-      "tab": "Vehicle Theft & Combat",
-      "section": "VEHICLE THEFT",
-      "label": "HELICOPTERS STOLEN",
       "value": 5,
       "scope": "General"
     },
     {
       "tab": "Vehicle Theft & Combat",
       "section": "VEHICLE THEFT",
+      "label": "WATERCRAFT STOLEN",
+      "value": 28,
+      "scope": "General"
+    },
+    {
+      "tab": "Vehicle Theft & Combat",
+      "section": "VEHICLE THEFT",
+      "label": "HELICOPTERS STOLEN",
+      "value": 6,
+      "scope": "General"
+    },
+    {
+      "tab": "Vehicle Theft & Combat",
+      "section": "VEHICLE THEFT",
       "label": "PLANES STOLEN",
-      "value": 10,
+      "value": 16,
       "scope": "General"
     },
     {
@@ -1176,7 +1176,7 @@
       "tab": "Vehicle Theft & Combat",
       "section": "VEHICLE THEFT",
       "label": "CARS JACKED",
-      "value": 18,
+      "value": 19,
       "scope": "General"
     },
     {
@@ -1190,63 +1190,63 @@
       "tab": "Vehicle Theft & Combat",
       "section": "VEHICLE THEFT",
       "label": "VEHICLES STOLEN WITH SLIM JIM",
-      "value": 85,
+      "value": 96,
       "scope": "General"
     },
     {
       "tab": "Vehicle Theft & Combat",
       "section": "VEHICLE THEFT",
       "label": "KEYS CLONED",
-      "value": 33,
+      "value": 53,
       "scope": "General"
     },
     {
       "tab": "Vehicle Theft & Combat",
       "section": "VEHICLE THEFT",
       "label": "VEHICLES HOTWIRED",
-      "value": 143,
+      "value": 159,
       "scope": "General"
     },
     {
       "tab": "Vehicle Theft & Combat",
       "section": "COMBAT",
       "label": "CIVILIANS KILLED",
-      "value": 41,
+      "value": 52,
       "scope": "General"
     },
     {
       "tab": "Vehicle Theft & Combat",
       "section": "COMBAT",
       "label": "CIVILIANS INCAPACITATED",
-      "value": 183,
+      "value": 237,
       "scope": "General"
     },
     {
       "tab": "Vehicle Theft & Combat",
       "section": "COMBAT",
       "label": "ENEMIES KILLED",
-      "value": 408,
+      "value": 493,
       "scope": "General"
     },
     {
       "tab": "Vehicle Theft & Combat",
       "section": "COMBAT",
       "label": "ENEMIES INCAPACITATED",
-      "value": 590,
+      "value": 733,
       "scope": "General"
     },
     {
       "tab": "Vehicle Theft & Combat",
       "section": "COMBAT",
       "label": "COPS KILLED",
-      "value": 95,
+      "value": 107,
       "scope": "General"
     },
     {
       "tab": "Vehicle Theft & Combat",
       "section": "COMBAT",
       "label": "COPS INCAPACITATED",
-      "value": 169,
+      "value": 194,
       "scope": "General"
     },
     {
@@ -1260,7 +1260,7 @@
       "tab": "Vehicle Theft & Combat",
       "section": "COMBAT",
       "label": "NOOSE AGENTS INCAPACITATED",
-      "value": 46,
+      "value": 48,
       "scope": "General"
     },
     {
@@ -1281,56 +1281,56 @@
       "tab": "Vehicle Theft & Combat",
       "section": "COMBAT",
       "label": "WEAPON KILLS",
-      "value": 533,
+      "value": 636,
       "scope": "General"
     },
     {
       "tab": "Vehicle Theft & Combat",
       "section": "COMBAT",
       "label": "WEAPON INCAPACITATIONS",
-      "value": 862,
+      "value": 1069,
       "scope": "General"
     },
     {
       "tab": "Vehicle Theft & Combat",
       "section": "COMBAT",
       "label": "STEALTH TAKEDOWNS",
-      "value": 65,
+      "value": 75,
       "scope": "General"
     },
     {
       "tab": "Vehicle Theft & Combat",
       "section": "COMBAT",
       "label": "HIT & RUN KILLS",
-      "value": 37,
+      "value": 43,
       "scope": "General"
     },
     {
       "tab": "Vehicle Theft & Combat",
       "section": "COMBAT",
       "label": "DRIVE-BY KILLS",
-      "value": 47,
+      "value": 77,
       "scope": "General"
     },
     {
       "tab": "Vehicle Theft & Combat",
       "section": "COMBAT",
       "label": "WEAPONIZED VEHICLE KILLS",
-      "value": 8,
+      "value": 28,
       "scope": "General"
     },
     {
       "tab": "Vehicle Theft & Combat",
       "section": "COMBAT",
       "label": "VEHICLES INCAPACITATED",
-      "value": 135,
+      "value": 182,
       "scope": "General"
     },
     {
       "tab": "Vehicle Theft & Combat",
       "section": "COMBAT",
       "label": "LAND VEHICLES DESTROYED",
-      "value": 55,
+      "value": 69,
       "scope": "General"
     },
     {
@@ -1344,14 +1344,14 @@
       "tab": "Vehicle Theft & Combat",
       "section": "COMBAT",
       "label": "AIRCRAFT DESTROYED",
-      "value": 14,
+      "value": 22,
       "scope": "General"
     },
     {
       "tab": "Vehicle Theft & Combat",
       "section": "COMBAT",
       "label": "ANIMALS KILLED",
-      "value": 104,
+      "value": 137,
       "scope": "General"
     },
     {
@@ -1365,21 +1365,21 @@
       "tab": "Deaths & Losses",
       "section": "BUSTED & WASTED",
       "label": "TOTAL DEATHS",
-      "value": 12,
+      "value": 15,
       "scope": "General"
     },
     {
       "tab": "Deaths & Losses",
       "section": "BUSTED & WASTED",
       "label": "DEATHS BY COMBAT",
-      "value": 6,
+      "value": 8,
       "scope": "General"
     },
     {
       "tab": "Deaths & Losses",
       "section": "BUSTED & WASTED",
       "label": "DEATHS BY EXPLOSION",
-      "value": 1,
+      "value": 2,
       "scope": "General"
     },
     {
@@ -1498,14 +1498,14 @@
       "tab": "Deaths & Losses",
       "section": "LOSSES",
       "label": "VEHICLES IMPOUNDED",
-      "value": 8,
+      "value": 10,
       "scope": "General"
     },
     {
       "tab": "Deaths & Losses",
       "section": "LOSSES",
       "label": "OWNED VEHICLES DESTROYED",
-      "value": 5,
+      "value": 9,
       "scope": "General"
     },
     {
@@ -1540,7 +1540,7 @@
       "tab": "Favorites",
       "section": "FAVORITES",
       "label": "WATERCRAFT",
-      "value": "CALDER SHASA",
+      "value": "AIRGATOR AIRBOAT 09",
       "scope": "General"
     },
     {
@@ -1575,7 +1575,7 @@
       "tab": "Favorites",
       "section": "FAVORITES",
       "label": "ALCOHOLIC DRINK",
-      "value": "WHISKEY SHOT",
+      "value": "PATRIOT BEER",
       "scope": "General"
     },
     {
@@ -1631,7 +1631,7 @@
       "tab": "Time & Money",
       "section": "TIME & MONEY",
       "label": "TIME PLAYED",
-      "value": 216444,
+      "value": 265516,
       "unit": "s",
       "scope": "Jason"
     },
@@ -1639,7 +1639,7 @@
       "tab": "Time & Money",
       "section": "TIME & MONEY",
       "label": "MONEY EARNED",
-      "value": 1370807,
+      "value": 1711303,
       "unit": "USD",
       "scope": "Jason"
     },
@@ -1647,7 +1647,7 @@
       "tab": "Time & Money",
       "section": "TIME & MONEY",
       "label": "BUCKME EARNED",
-      "value": 1020055,
+      "value": 1336065,
       "unit": "USD",
       "scope": "Jason"
     },
@@ -1663,7 +1663,7 @@
       "tab": "Time & Money",
       "section": "TIME & MONEY",
       "label": "MONEY SPENT",
-      "value": 538367,
+      "value": 878478,
       "unit": "USD",
       "scope": "Jason"
     },
@@ -1671,7 +1671,7 @@
       "tab": "Time & Money",
       "section": "TIME & MONEY",
       "label": "VEHICLES FENCED",
-      "value": 296265,
+      "value": 350265,
       "unit": "USD",
       "scope": "Jason"
     },
@@ -1679,7 +1679,7 @@
       "tab": "Time & Money",
       "section": "TIME & MONEY",
       "label": "NARCOTICS FENCED",
-      "value": 97280,
+      "value": 98080,
       "unit": "USD",
       "scope": "Jason"
     },
@@ -1687,7 +1687,7 @@
       "tab": "Time & Money",
       "section": "TIME & MONEY",
       "label": "JEWELRY FENCED",
-      "value": 60980,
+      "value": 94450,
       "unit": "USD",
       "scope": "Jason"
     },
@@ -1695,7 +1695,7 @@
       "tab": "Time & Money",
       "section": "TIME & MONEY",
       "label": "MARKED BILLS FENCED",
-      "value": 167430,
+      "value": 254320,
       "unit": "USD",
       "scope": "Jason"
     },
@@ -1711,28 +1711,28 @@
       "tab": "Wellbeing",
       "section": "WELLBEING",
       "label": "ZOMBIX TAKEN",
-      "value": 71,
+      "value": 81,
       "scope": "Jason"
     },
     {
       "tab": "Wellbeing",
       "section": "WELLBEING",
       "label": "STATS BUFFED",
-      "value": 590,
+      "value": 736,
       "scope": "Jason"
     },
     {
       "tab": "Wellbeing",
       "section": "WELLBEING",
       "label": "STATS OVERPOWERED",
-      "value": 56,
+      "value": 68,
       "scope": "Jason"
     },
     {
       "tab": "Wellbeing",
       "section": "WELLBEING",
       "label": "TIMES WEIGHT GAINED",
-      "value": 1,
+      "value": 2,
       "scope": "Jason"
     },
     {
@@ -1774,7 +1774,7 @@
       "tab": "Wellbeing",
       "section": "WELLBEING",
       "label": "GYM EXERCISES COMPLETED",
-      "value": 64,
+      "value": 80,
       "scope": "Jason"
     },
     {
@@ -1788,70 +1788,70 @@
       "tab": "Crime",
       "section": "CRIME",
       "label": "CRIMES REPORTED",
-      "value": 669,
+      "value": 878,
       "scope": "Jason"
     },
     {
       "tab": "Crime",
       "section": "CRIME",
       "label": "VEHICLES STOLEN",
-      "value": 224,
+      "value": 277,
       "scope": "Jason"
     },
     {
       "tab": "Crime",
       "section": "CRIME",
       "label": "ROBBERIES COMMITTED",
-      "value": 33,
+      "value": 45,
       "scope": "Jason"
     },
     {
       "tab": "Crime",
       "section": "CRIME",
       "label": "CLEAN ROBBERIES",
-      "value": 2,
+      "value": 4,
       "scope": "Jason"
     },
     {
       "tab": "Crime",
       "section": "CRIME",
       "label": "CIVILIANS KILLED",
-      "value": 30,
+      "value": 39,
       "scope": "Jason"
     },
     {
       "tab": "Crime",
       "section": "CRIME",
       "label": "CIVILIANS INCAPACITATED",
-      "value": 131,
+      "value": 172,
       "scope": "Jason"
     },
     {
       "tab": "Crime",
       "section": "CRIME",
       "label": "LAW ENFORCEMENT KILLED",
-      "value": 63,
+      "value": 70,
       "scope": "Jason"
     },
     {
       "tab": "Crime",
       "section": "CRIME",
       "label": "LAW ENFORCEMENT INCAPACITATED",
-      "value": 163,
+      "value": 185,
       "scope": "Jason"
     },
     {
       "tab": "Crime",
       "section": "CRIME",
       "label": "ANIMALS KILLED",
-      "value": 93,
+      "value": 120,
       "scope": "Jason"
     },
     {
       "tab": "Crime",
       "section": "CRIME",
       "label": "TIME IN COMBAT",
-      "value": 17730,
+      "value": 21442,
       "unit": "s",
       "scope": "Jason"
     },
@@ -1859,7 +1859,7 @@
       "tab": "Crime",
       "section": "CRIME",
       "label": "TOTAL ACCURACY",
-      "value": 39,
+      "value": 37,
       "unit": "%",
       "scope": "Jason"
     },
@@ -1867,63 +1867,63 @@
       "tab": "Crime",
       "section": "CRIME",
       "label": "STEALTH TAKEDOWNS",
-      "value": 45,
+      "value": 52,
       "scope": "Jason"
     },
     {
       "tab": "Wanted",
       "section": "WANTED",
       "label": "TIMES WANTED",
-      "value": 151,
+      "value": 182,
       "scope": "Jason"
     },
     {
       "tab": "Wanted",
       "section": "WANTED",
       "label": "TOTAL WANTED STARS",
-      "value": 353,
+      "value": 427,
       "scope": "Jason"
     },
     {
       "tab": "Wanted",
       "section": "WANTED",
       "label": "1-STAR WANTED LEVELS EVADED",
-      "value": 33,
+      "value": 43,
       "scope": "Jason"
     },
     {
       "tab": "Wanted",
       "section": "WANTED",
       "label": "2-STAR WANTED LEVELS EVADED",
-      "value": 56,
+      "value": 68,
       "scope": "Jason"
     },
     {
       "tab": "Wanted",
       "section": "WANTED",
       "label": "3-STAR WANTED LEVELS EVADED",
-      "value": 45,
+      "value": 53,
       "scope": "Jason"
     },
     {
       "tab": "Wanted",
       "section": "WANTED",
       "label": "4-STAR WANTED LEVELS EVADED",
-      "value": 6,
+      "value": 8,
       "scope": "Jason"
     },
     {
       "tab": "Wanted",
       "section": "WANTED",
       "label": "5-STAR WANTED LEVELS EVADED",
-      "value": 3,
+      "value": 6,
       "scope": "Jason"
     },
     {
       "tab": "Wanted",
       "section": "WANTED",
       "label": "LONGEST WANTED DURATION",
-      "value": 1766,
+      "value": 2944,
       "unit": "s",
       "scope": "Jason"
     },
@@ -1952,7 +1952,7 @@
       "tab": "Favorites",
       "section": "FAVORITES",
       "label": "WATERCRAFT",
-      "value": "CALDER SHASA",
+      "value": "AIRGATOR AIRBOAT 09",
       "scope": "Jason"
     },
     {
@@ -1966,14 +1966,14 @@
       "tab": "Favorites",
       "section": "FAVORITES",
       "label": "EXERCISE",
-      "value": "SQUAT",
+      "value": "CYCLING PROGRAM",
       "scope": "Jason"
     },
     {
       "tab": "Favorites",
       "section": "FAVORITES",
       "label": "FOOD",
-      "value": "APPLE",
+      "value": "FUEL TANK PROTEIN BAR",
       "scope": "Jason"
     },
     {
@@ -1987,14 +1987,14 @@
       "tab": "Favorites",
       "section": "FAVORITES",
       "label": "ALCOHOLIC DRINK",
-      "value": "WHISKEY SHOT",
+      "value": "PATRIOT BEER",
       "scope": "Jason"
     },
     {
       "tab": "Time & Money",
       "section": "TIME & MONEY",
       "label": "TIME PLAYED",
-      "value": 81718,
+      "value": 101618,
       "unit": "s",
       "scope": "Lucia"
     },
@@ -2002,7 +2002,7 @@
       "tab": "Time & Money",
       "section": "TIME & MONEY",
       "label": "MONEY EARNED",
-      "value": 372840,
+      "value": 557667,
       "unit": "USD",
       "scope": "Lucia"
     },
@@ -2010,7 +2010,7 @@
       "tab": "Time & Money",
       "section": "TIME & MONEY",
       "label": "BUCKME EARNED",
-      "value": 308765,
+      "value": 492655,
       "unit": "USD",
       "scope": "Lucia"
     },
@@ -2026,7 +2026,7 @@
       "tab": "Time & Money",
       "section": "TIME & MONEY",
       "label": "MONEY SPENT",
-      "value": 204251,
+      "value": 288757,
       "unit": "USD",
       "scope": "Lucia"
     },
@@ -2034,7 +2034,7 @@
       "tab": "Time & Money",
       "section": "TIME & MONEY",
       "label": "VEHICLES FENCED",
-      "value": 142750,
+      "value": 192810,
       "unit": "USD",
       "scope": "Lucia"
     },
@@ -2042,7 +2042,7 @@
       "tab": "Time & Money",
       "section": "TIME & MONEY",
       "label": "NARCOTICS FENCED",
-      "value": 17780,
+      "value": 23060,
       "unit": "USD",
       "scope": "Lucia"
     },
@@ -2050,7 +2050,7 @@
       "tab": "Time & Money",
       "section": "TIME & MONEY",
       "label": "JEWELRY FENCED",
-      "value": 19160,
+      "value": 23680,
       "unit": "USD",
       "scope": "Lucia"
     },
@@ -2058,7 +2058,7 @@
       "tab": "Time & Money",
       "section": "TIME & MONEY",
       "label": "MARKED BILLS FENCED",
-      "value": 66850,
+      "value": 117820,
       "unit": "USD",
       "scope": "Lucia"
     },
@@ -2074,14 +2074,14 @@
       "tab": "Wellbeing",
       "section": "WELLBEING",
       "label": "ZOMBIX TAKEN",
-      "value": 29,
+      "value": 32,
       "scope": "Lucia"
     },
     {
       "tab": "Wellbeing",
       "section": "WELLBEING",
       "label": "STATS BUFFED",
-      "value": 284,
+      "value": 377,
       "scope": "Lucia"
     },
     {
@@ -2116,7 +2116,7 @@
       "tab": "Wellbeing",
       "section": "WELLBEING",
       "label": "STRENGTH LEVELED UP",
-      "value": 3,
+      "value": 4,
       "scope": "Lucia"
     },
     {
@@ -2137,7 +2137,7 @@
       "tab": "Wellbeing",
       "section": "WELLBEING",
       "label": "GYM EXERCISES COMPLETED",
-      "value": 29,
+      "value": 48,
       "scope": "Lucia"
     },
     {
@@ -2151,21 +2151,21 @@
       "tab": "Crime",
       "section": "CRIME",
       "label": "CRIMES REPORTED",
-      "value": 213,
+      "value": 253,
       "scope": "Lucia"
     },
     {
       "tab": "Crime",
       "section": "CRIME",
       "label": "VEHICLES STOLEN",
-      "value": 82,
+      "value": 97,
       "scope": "Lucia"
     },
     {
       "tab": "Crime",
       "section": "CRIME",
       "label": "ROBBERIES COMMITTED",
-      "value": 15,
+      "value": 17,
       "scope": "Lucia"
     },
     {
@@ -2179,42 +2179,42 @@
       "tab": "Crime",
       "section": "CRIME",
       "label": "CIVILIANS KILLED",
-      "value": 11,
+      "value": 13,
       "scope": "Lucia"
     },
     {
       "tab": "Crime",
       "section": "CRIME",
       "label": "CIVILIANS INCAPACITATED",
-      "value": 52,
+      "value": 65,
       "scope": "Lucia"
     },
     {
       "tab": "Crime",
       "section": "CRIME",
       "label": "LAW ENFORCEMENT KILLED",
-      "value": 60,
+      "value": 65,
       "scope": "Lucia"
     },
     {
       "tab": "Crime",
       "section": "CRIME",
       "label": "LAW ENFORCEMENT INCAPACITATED",
-      "value": 62,
+      "value": 67,
       "scope": "Lucia"
     },
     {
       "tab": "Crime",
       "section": "CRIME",
       "label": "ANIMALS KILLED",
-      "value": 11,
+      "value": 17,
       "scope": "Lucia"
     },
     {
       "tab": "Crime",
       "section": "CRIME",
       "label": "TIME IN COMBAT",
-      "value": 8256,
+      "value": 9822,
       "unit": "s",
       "scope": "Lucia"
     },
@@ -2230,49 +2230,49 @@
       "tab": "Crime",
       "section": "CRIME",
       "label": "STEALTH TAKEDOWNS",
-      "value": 20,
+      "value": 23,
       "scope": "Lucia"
     },
     {
       "tab": "Wanted",
       "section": "WANTED",
       "label": "TIMES WANTED",
-      "value": 57,
+      "value": 71,
       "scope": "Lucia"
     },
     {
       "tab": "Wanted",
       "section": "WANTED",
       "label": "TOTAL WANTED STARS",
-      "value": 135,
+      "value": 163,
       "scope": "Lucia"
     },
     {
       "tab": "Wanted",
       "section": "WANTED",
       "label": "1-STAR WANTED LEVELS EVADED",
-      "value": 14,
+      "value": 16,
       "scope": "Lucia"
     },
     {
       "tab": "Wanted",
       "section": "WANTED",
       "label": "2-STAR WANTED LEVELS EVADED",
-      "value": 19,
+      "value": 27,
       "scope": "Lucia"
     },
     {
       "tab": "Wanted",
       "section": "WANTED",
       "label": "3-STAR WANTED LEVELS EVADED",
-      "value": 13,
+      "value": 14,
       "scope": "Lucia"
     },
     {
       "tab": "Wanted",
       "section": "WANTED",
       "label": "4-STAR WANTED LEVELS EVADED",
-      "value": 9,
+      "value": 10,
       "scope": "Lucia"
     },
     {
@@ -2301,14 +2301,14 @@
       "tab": "Favorites",
       "section": "FAVORITES",
       "label": "OVERALL VEHICLE",
-      "value": "VAPID STANIER G2",
+      "value": "NAGASAKI SFB 1000",
       "scope": "Lucia"
     },
     {
       "tab": "Favorites",
       "section": "FAVORITES",
       "label": "LAND VEHICLE",
-      "value": "VAPID STANIER G2",
+      "value": "NAGASAKI SFB 1000",
       "scope": "Lucia"
     },
     {
@@ -2357,7 +2357,7 @@
       "tab": "Story",
       "section": "CURRENT CHAPTER",
       "label": "CHAPTER NAME",
-      "value": "PARTY HARD",
+      "value": "DIRTY WORK",
       "scope": "General"
     }
   ]
